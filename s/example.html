@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>重定向中...</title>
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    (function() {
+      // 目标URL - 请替换为你的实际目标URL
+      var targetUrl = "https://example.com/your-page?utm_source=default&utm_medium=shortlink&utm_campaign=example";
+
+      // 获取当前页面的查询参数
+      var currentParams = new URLSearchParams(window.location.search);
+
+      // 解析目标URL
+      var url = new URL(targetUrl);
+      var targetParams = new URLSearchParams(url.search);
+
+      // 合并参数（当前页面的参数优先，这样可以覆盖或添加新的UTM参数）
+      currentParams.forEach(function(value, key) {
+        targetParams.set(key, value);
+      });
+
+      // 构建最终URL
+      url.search = targetParams.toString();
+      var finalUrl = url.toString();
+
+      // 立即重定向
+      window.location.replace(finalUrl);
+    })();
+  </script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f5f5f5;
+    }
+    .loading {
+      text-align: center;
+    }
+    .spinner {
+      border: 3px solid #f3f3f3;
+      border-top: 3px solid #0066cc;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 20px;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    p {
+      color: #666;
+      font-size: 16px;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="loading">
+    <div class="spinner"></div>
+    <p>正在重定向...</p>
+    <noscript>
+      <p>请启用JavaScript或<a href="https://example.com/your-page">点击这里</a>手动跳转</p>
+    </noscript>
+  </div>
+</body>
+</html>
