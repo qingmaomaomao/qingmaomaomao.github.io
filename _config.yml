@@ -9,11 +9,11 @@
 locale                   : "en-US"
 title                    : "QingMaoGuo"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "郭正栋"
+description              : &description "郭正栋 · 算法产品双修 · Seele 联合创始人 · 前腾讯产品专家"
 url                      : https://qingmaomaomao.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "qingmaomaomao/qingmaomaomao.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "郭正栋"
   avatar           : "profile.png"
-  bio              : "一个学数学的，懂算法的产品经理，创业中"
+  bio              : "一个学数学的，算法产品双修，创业中"
   location         : "ShenZhen"
   employer         :
   pubmed           : 
@@ -111,14 +111,19 @@ author:
   tumblr           :
   twitter          : #
   vine             :
-  Jike             : https://okjk.co/sUnM7O
   xing             :
   youtube          :
   wikipedia        :
   links:
-    - label: "JIKE"
+    - label: "即刻"
       icon: "fas fa-fw fa-link"
-      url: "https://mademistakes.com"
+      url: "https://okjk.co/sUnM7O"
+    - label: "小宇宙播客"
+      icon: "fas fa-fw fa-podcast"
+      url: "https://www.xiaoyuzhoufm.com/podcast/5e8179dc418a84a046aeebf1"
+    - label: "网易云音乐"
+      icon: "fas fa-fw fa-music"
+      url: "http://163cn.tv/9lZXi2"
 
 
 # Reading Files
