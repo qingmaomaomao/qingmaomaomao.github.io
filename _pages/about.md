@@ -10,14 +10,13 @@ redirect_from:
 
 **Seele 联合创始人 · 产品 / 模型负责人**。算法产品双修，10 年产品经验，前腾讯产品专家。
 
-数学系出身，产品与算法双修：既做产品架构与增长，也带算法与研发团队、做过从 0 到 1 的技术架构，主导过亿级用户产品的增长。
+数学系出身，既做产品架构与增长，也带算法与研发团队、做过从 0 到 1 的技术架构，主导过亿级用户产品的增长。
 
 主要经历：小鹅拼拼 / 幻核 产品 & 增长负责人；超级 QQ 秀海外版负责人；LOOK 业务合伙人、早期创始团队；唯物联合创始人 & CTO、苹果优秀开发者。
 
-工作之外：[音乐人](http://163cn.tv/9lZXi2)、鼓手、[电台主播](https://www.xiaoyuzhoufm.com/podcast/5e8179dc418a84a046aeebf1)。
+工作之外：[音乐人](http://163cn.tv/9lZXi2)、鼓手、[播客主播](https://www.xiaoyuzhoufm.com/podcast/5e8179dc418a84a046aeebf1)。
 
-Portfolio
-======
+## Experience
 
 ### 腾讯 · 超级 QQ 秀海外版（QQ-Zplan）· 业务负责人 · 2022.5-2022.10
 
@@ -46,7 +45,34 @@ LOOK 是专注于女性消费领域的零售平台，业务包含以小程序为
 
 作为联合创始人兼 CTO，负责整体技术架构与研发团队建设，以及产品和业务管理。
 
-Education
-======
+## Research
+
+<style>
+.paper-card{border:1px solid #e8e8e8;border-radius:10px;background:#fff;margin:1em 0;transition:box-shadow .2s ease,transform .2s ease;}
+.paper-card:hover{box-shadow:0 6px 22px rgba(0,0,0,.12);transform:translateY(-2px);}
+.paper-card a{display:flex;gap:1.1em;align-items:flex-start;padding:1em;text-decoration:none;color:inherit;}
+.paper-card img{width:190px;flex-shrink:0;border:1px solid #eee;border-radius:6px;display:block;}
+.paper-card .pc-body{display:block;flex:1;}
+.paper-card .pc-venue{display:block;color:#7a5cc0;font-size:.82em;font-weight:600;letter-spacing:.02em;margin-bottom:.35em;}
+.paper-card .pc-title{display:block;font-weight:700;font-size:1.05em;line-height:1.4;margin-bottom:.5em;}
+.paper-card .pc-desc{display:block;font-size:.9em;color:#666;line-height:1.55;}
+.paper-card .pc-more{color:#7a5cc0;font-weight:600;}
+@media (max-width:640px){.paper-card a{flex-direction:column;}.paper-card img{width:100%;}}
+</style>
+
+<div class="paper-card">
+<a href="https://arxiv.org/abs/2605.16745">
+<img src="/images/eva01.jpg" alt="EVA01 论文首页预览" loading="lazy">
+<span class="pc-body">
+<span class="pc-venue">arXiv 2026 · cs.CV · SeeleAI</span>
+<span class="pc-title">EVA01: Unified Native 3D Understanding and Generation via Mixture-of-Transformers</span>
+<span class="pc-desc">Seele 团队提出的原生 3D 统一理解与生成框架，基于 Mixture-of-Transformers（理解专家 + 生成专家），实现文本到 3D 生成与多轮几何编辑并保持身份一致。<span class="pc-more"> 阅读全文 →</span></span>
+</span>
+</a>
+</div>
+
+<p style="font-size:.9em;margin-top:.4em;">更多论文见 <a href="/publications/">Publications</a>。</p>
+
+## Education
 
 ### 北方工业大学 · 数理统计系 · 2012.7-2016.7
